@@ -51,14 +51,14 @@
     {
       "id": "com.debatecast.app",
       "name": "DebateCast",
-      "version_code": 10,
-      "version_name": "2.0.3",
-      "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.3/debatecast-v2.0.3.apk",
-      "sha256": "b0f7db5961fa71ad34eb09a0e2d56016270d5940fce3a8d2a137727a59795d79",
-      "size": 76478349,
+      "version_code": 11,
+      "version_name": "2.0.4",
+      "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.4/debatecast-v2.0.4.apk",
+      "sha256": "faa6559ecf38a39879cf2d8190185be8471ab65af662fc3b3d72d0a52b144c90",
+      "size": 76900421,
       "icon_text": "D",
       "icon_color": "#5B3A8E",
-      "release_notes": "למידת סגנון מתמלולי פרקים אמיתיים (RSS, כתוביות YouTube, תמלול Whisper על המכשיר): פתיח, מבנה קטעים וסגירה כמו בתוכנית המקורית. תיקוני איכות תסריט: בלי boilerplate של RSS, בלי חזרות, כיסוי פרטי הנושא, תיקון אוטומטי במקום חסימת אישור."
+      "release_notes": "למידה מפרקים מלאים: האפליקציה מורידה 3 פרקים מלאים, מתמללת אותם על המכשיר ברקע (עם נוטיפיקציית התקדמות וסיום, והמשך אחרי הפרעה) ולומדת מהם מבנה, פתיח, קטעים וסגירה. תיקוני איכות: מקורות מחקר רלוונטיים בלבד, כיסוי פרטים קונקרטיים מהנושא, ניקוי catchphrases וציטוטים, אישור לא נחסם על תיקונים אוטומטיים. אפשרות כתיבת תסריט בענן עם מפתח API אישי (כבוי כברירת מחדל)."
     },
     {
       "id": "com.vocallift.app",
