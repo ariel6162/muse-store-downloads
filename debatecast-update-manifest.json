@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "2.0.0",
-  "releaseTitle": "DebateCast v2.0.0",
-  "releaseNotes": "פרקי מארחים חדשים: בוחרים שני מארחים מאומתים מהספרייה ונושא, והאפליקציה בונה תסריט דיבייט באנגלית עם ציטוטים למקורות, הקראה בקולות AI (עם גילוי ברור שמדובר בקולות מלאכותיים), עריכת אודיו ומאסטרינג ל־-16 LUFS, וספריית פרקים עם נגן ופרקי־משנה. שימו לב: הגרסה חתומה במפתח חדש, לכן נדרשת הסרה חד־פעמית של הגרסה הישנה והתקנה מחדש מהחנות.",
-  "apkUrl": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.0/debatecast-v2.0.0.apk",
-  "apkFileName": "debatecast-v2.0.0.apk",
+  "versionCode": 8,
+  "versionName": "2.0.1",
+  "releaseTitle": "DebateCast v2.0.1",
+  "releaseNotes": "תיקון יצירת מארחים: חיפוש דגימות קול כללי שעובד גם למארחי תוכניות משותפות/רשתות (שם המארח לא חייב להופיע בכותרת התוכנית), יותר פרוסות אודיו מכל מקור, סגמנטציה גמישה ואבחון שגיאות ברור. תיקון הורדת מודלים: גודל Gemma נכון, השלמה לפי גודל מהשרת, המשך הורדה חלקית בלי להתחיל מחדש — קובץ שכבר ירד במלואו יתקבל מיד.",
+  "apkUrl": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.1/debatecast-v2.0.1.apk",
+  "apkFileName": "debatecast-v2.0.1.apk",
   "minAndroidSdk": 29,
-  "sha256": "40e438d88640ca22c89749f49d1f029088eaf37a43d066a47cff93ea64a084b9",
-  "size": 76158861,
-  "publishedAt": "2026-12-26T15:45:46Z"
+  "sha256": "fcc82504d662505217efa2920d392455410741a58b3da541f30b1cd5f3f7e4ad",
+  "size": 76228493,
+  "publishedAt": "2026-12-26T16:28:21Z"
 }
