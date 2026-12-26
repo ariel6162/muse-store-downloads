@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "2.0.2",
-  "releaseTitle": "DebateCast v2.0.2",
-  "releaseNotes": "תיקון יצירת תסריט: פורמט JSONL שטוח במקום JSON מקונן, תיקון אוטומטי של פלט פגום מהמודל, הצלת תורות תקינות וניסיון חוזר אוטומטי עם הודעת שגיאה — פרק לא ייכשל יותר בגלל סוגר אחד לא במקום.",
-  "apkUrl": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.2/debatecast-v2.0.2.apk",
-  "apkFileName": "debatecast-v2.0.2.apk",
+  "versionCode": 10,
+  "versionName": "2.0.3",
+  "releaseTitle": "DebateCast v2.0.3",
+  "releaseNotes": "למידת סגנון מתמלולי פרקים אמיתיים (RSS, כתוביות YouTube, תמלול Whisper על המכשיר): פתיח, מבנה קטעים וסגירה כמו בתוכנית המקורית. תיקוני איכות תסריט: בלי boilerplate של RSS, בלי חזרות, כיסוי פרטי הנושא, תיקון אוטומטי במקום חסימת אישור.",
+  "apkUrl": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.3/debatecast-v2.0.3.apk",
+  "apkFileName": "debatecast-v2.0.3.apk",
   "minAndroidSdk": 29,
-  "sha256": "d265624c797119b2e2c3e0f56cb809f170257188965ba8d172b3af8ad4db64e2",
-  "size": 76232589,
-  "publishedAt": "2026-12-26T17:52:48Z"
+  "sha256": "b0f7db5961fa71ad34eb09a0e2d56016270d5940fce3a8d2a137727a59795d79",
+  "size": 76478349,
+  "publishedAt": "2026-12-26T19:50:59Z"
 }
