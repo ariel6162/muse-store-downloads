@@ -51,14 +51,14 @@
     {
       "id": "com.debatecast.app",
       "name": "DebateCast",
-      "version_code": 8,
-      "version_name": "2.0.1",
-      "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.1/debatecast-v2.0.1.apk",
-      "sha256": "fcc82504d662505217efa2920d392455410741a58b3da541f30b1cd5f3f7e4ad",
-      "size": 76228493,
+      "version_code": 9,
+      "version_name": "2.0.2",
+      "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.2/debatecast-v2.0.2.apk",
+      "sha256": "d265624c797119b2e2c3e0f56cb809f170257188965ba8d172b3af8ad4db64e2",
+      "size": 76232589,
       "icon_text": "D",
       "icon_color": "#5B3A8E",
-      "release_notes": "תיקון יצירת מארחים: חיפוש דגימות קול כללי שעובד גם למארחי תוכניות משותפות/רשתות (שם המארח לא חייב להופיע בכותרת התוכנית), יותר פרוסות אודיו מכל מקור, סגמנטציה גמישה ואבחון שגיאות ברור. תיקון הורדת מודלים: גודל Gemma נכון, השלמה לפי גודל מהשרת, המשך הורדה חלקית בלי להתחיל מחדש — קובץ שכבר ירד במלואו יתקבל מיד."
+      "release_notes": "תיקון יצירת תסריט: פורמט JSONL שטוח במקום JSON מקונן, תיקון אוטומטי של פלט פגום מהמודל, הצלת תורות תקינות וניסיון חוזר אוטומטי עם הודעת שגיאה — פרק לא ייכשל יותר בגלל סוגר אחד לא במקום."
     },
     {
       "id": "com.vocallift.app",
