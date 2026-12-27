@@ -3,14 +3,14 @@
     {
       "id": "com.ariel.musestore",
       "name": "החנות שלי",
-      "version_code": 1,
-      "version_name": "1.0.0",
-      "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/v1.0.0/muse-store-v1.0.0.apk",
-      "sha256": "a095ab2622ecde6dbd07f9e260e44c3e0bf197f0a08cf1baa70194d1f6c45f73",
-      "size": 49989,
+      "version_code": 2,
+      "version_name": "1.1.0",
+      "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/v1.1.0/muse-store-v1.1.0.apk",
+      "sha256": "832746939c675411bb3f4fd8d33ac5d53c9d2bbabd48747b35612d41692227f9",
+      "size": 83849,
       "icon_text": "ח",
       "icon_color": "#1B7A43",
-      "release_notes": "גרסה ראשונה: חנות אישית חדשה בחתימה שלנו. קטלוג בעברית, חיפוש, מצב התקנה לכל אפליקציה, הורדה עם אימות חתימת קובץ והתקנה."
+      "release_notes": "עיצוב חדש בשפת Google Play: חיפוש, קטגוריות, כרטיסים מובילים, ניווט תחתון ודף אפליקציה מלא. כפתור שיתוף לכל אפליקציה: שליחת קישור הורדה, העתקה וקוד QR."
     },
     {
       "id": "com.frontline1944.rts",
