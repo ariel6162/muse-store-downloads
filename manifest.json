@@ -89,19 +89,23 @@
     {
       "id": "com.vocallift.app",
       "name": "VocalLift",
-      "version_code": 2,
-      "version_name": "1.1.0",
-      "apk_url": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.0/vocallift-v1.1.0.apk",
-      "sha256": "fc79ee90464c7e42f7ee20f34e93a51cd4ee02b09f33e0fe43f1105ffb51dfa9",
+      "version_code": 3,
+      "version_name": "1.1.1",
+      "apk_url": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.1/vocallift-v1.1.1.apk",
+      "sha256": "9b26f479dcd9d93303c65b87dfb477e59ac646861f5122ba4fc4733dfbe72a09",
       "size": 181522010,
       "icon_text": "V",
       "icon_color": "#B51B6F",
-      "release_notes": "תיקון קריסה בהקלטות מעל 19 שניות: עיבוד בזרימה מהדיסק עם זיכרון קבוע, בלי תלות באורך ההקלטה. אפקטים חדשים לקול המבודד (טבעי / חם / מרגש / במה) עם סליידר עוצמה, ואוטו־טיון עם בחירת סולם וטוניקה, עוצמה ומהירות תיקון. שימו לב: הגרסה חתומה במפתח חדש, לכן נדרשת הסרה חד־פעמית של הגרסה הישנה והתקנה מחדש מהחנות.",
+      "release_notes": "תיקון קריסה בעריכת אוטו־טיון: רינדור אחד בכל פעם, ביטול מיידי של רינדורים קודמים, וניתוח גובה צליל מהיר בהרבה. גרירת הסליידרים כבר לא מצטברת ולא סוגרת את האפליקציה.",
       "screenshots": [
         "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/vocallift-1.jpg",
         "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/vocallift-2.jpg"
       ],
-      "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
+      "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר",
+      "versionCode": 3,
+      "versionName": "1.1.1",
+      "apkUrl": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.1/vocallift-v1.1.1.apk",
+      "releaseNotes": "תיקון קריסה בעריכת אוטו־טיון: רינדור אחד בכל פעם, ביטול מיידי של רינדורים קודמים, וניתוח גובה צליל מהיר בהרבה. גרירת הסליידרים כבר לא מצטברת ולא סוגרת את האפליקציה."
     },
     {
       "id": "com.ariel.templeeye",
