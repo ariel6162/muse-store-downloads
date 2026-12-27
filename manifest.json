@@ -110,22 +110,22 @@
     {
       "id": "com.ariel.templeeye",
       "name": "Temple of the Eye",
-      "version_code": 5,
-      "version_name": "4.0.0",
-      "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v4.0.0/temple-of-the-eye-v4.0.0.apk",
-      "sha256": "ae41a525829419651972029824f115bc3fd284f24f9041f086d854dd44005e39",
-      "size": 3319808,
+      "version_code": 6,
+      "version_name": "5.0.0",
+      "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v5.0.0/temple-of-the-eye-v5.0.0.apk",
+      "sha256": "fdf3ec8c2ad2d8543c703e4abcb70b2df84271e6dd1fe82d5473e54ddc770b6d",
+      "size": 11593941,
       "icon_text": "👁",
       "icon_color": "#7A1B2E",
       "category": "games",
-      "release_notes": "איור אפי מצויר ביד, הרפתקה דו־ממדית, כל חיתוך שונה.",
+      "release_notes": "5.0.0: third-person epic illustration (not platformer), first-slash crash fix, varied brush slashes.",
       "screenshots": [
-        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple-1.jpg",
-        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple-2.jpg",
-        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple-3.jpg",
-        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple-4.jpg"
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-1.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-2.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-3.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-4.jpg"
       ],
-      "screenshots_note": "רינדורי תוכנה של המשחק, לא צילומי מכשיר"
+      "screenshots_note": "רינדורי תוכנה של סצנת המשחק, לא צילומי מכשיר"
     },
     {
       "id": "com.leadmanager.app",
