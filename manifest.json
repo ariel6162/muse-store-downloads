@@ -163,14 +163,14 @@
   {
    "id": "com.ariel.wishlist",
    "name": "ווישליסט",
-   "version_code": 4,
-   "version_name": "1.1.0",
-   "apk_url": "https://github.com/ariel6162/wishlist-downloads/releases/download/v1.1.0/wishlist-v1.1.0.apk",
-   "sha256": "848401c0f7b9ea07220775670005f612dbc1a6449b3e980a30d4b80c77967399",
-   "size": 58021,
+   "version_code": 5,
+   "version_name": "2.0.0",
+   "apk_url": "https://github.com/ariel6162/wishlist-downloads/releases/download/v2.0.0/wishlist-v2.0.0.apk",
+   "sha256": "8ef20e53b47c96c750da2b35a6b6e52d99ba653afe696ec1da236d1a0d6208ec",
+   "size": 70309,
    "icon_text": "ו",
    "icon_color": "#B33A2B",
-   "release_notes": "1.1.0: מוצרי דוגמה בהתחלה ועיצוב חדש."
+   "release_notes": "2.0.0: הסוכן משווה מחירים בעצמו בכל המקורות ומוצא את הדיל הזול, תמונות אמיתיות ועיצוב פרימיום."
   }
  ]
 }
