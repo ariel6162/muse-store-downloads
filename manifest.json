@@ -141,6 +141,24 @@
       "release_notes": "1.7.0 חתומה במפתח חדש — לא מתקינה מעל הישנה. לפני הסרת הישנה: הגדרות ← שתף קובץ גיבוי; בחדשה: ייבא גיבוי מהגרסה הישנה. גיבוי מלא: לידים, הודעות, שיחות, סיכומים, חוקים והגדרות, במיזוג בלי מחיקה.",
       "screenshots": [],
       "screenshots_note": "אין צילומי מכשיר עדיין"
+    },
+    {
+      "id": "com.empiresofages.rts",
+      "name": "Empires of Ages",
+      "version_code": 7,
+      "version_name": "5.0.0",
+      "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v5.0.0/empires-of-ages-v5.0.0.apk",
+      "sha256": "ac48232c790ad0293be098b72c1e7bf713b393f62f9c6ce4f694fbfd4d75eda2",
+      "size": 3701116,
+      "icon_text": "E",
+      "icon_color": "#8A5A12",
+      "release_notes": "Visual upgrade to AoE Mobile level: richer cities, terrain, lighting, animations and effects. English by default, Hebrew toggle. Rally flags, enemy-wave warnings, kill streaks.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/empires-city.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/empires-battle.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/empires-title.png"
+      ],
+      "screenshots_note": "רינדורי תוכנה של המשחק, לא צילומי מכשיר"
     }
   ]
 }
