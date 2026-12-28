@@ -170,7 +170,13 @@
    "size": 70309,
    "icon_text": "ו",
    "icon_color": "#B33A2B",
-   "release_notes": "2.0.0: הסוכן משווה מחירים בעצמו בכל המקורות ומוצא את הדיל הזול, תמונות אמיתיות ועיצוב פרימיום."
+   "release_notes": "2.0.0: הסוכן משווה מחירים בעצמו בכל המקורות ומוצא את הדיל הזול, תמונות אמיתיות ועיצוב פרימיום.",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-deals.png",
+    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-detail.png",
+    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-projects.png"
+   ],
+   "screenshots_note": "רינדורי תוכנה של הגרסה הנוכחית, לא צילומי מכשיר"
   }
  ]
 }
