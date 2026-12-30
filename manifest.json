@@ -178,6 +178,25 @@
         "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-projects.png"
       ],
       "screenshots_note": "רינדורי תוכנה של הגרסה הנוכחית, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.ariel.agesunbound",
+      "name": "Ages Unbound",
+      "version_code": 1,
+      "version_name": "1.0.0",
+      "apk_url": "https://github.com/ariel6162/ages-unbound-downloads/releases/download/v1.0.0/ages-unbound-v1.0.0.apk",
+      "sha256": "cf5f281112562630389c985d9f52f4f1217cd6d4b218e51f7334ceadc63a0276",
+      "size": 9051753,
+      "icon_text": "A",
+      "icon_color": "#8A5A12",
+      "release_notes": "New parallel strategy game in the demo v2 style: true 3D low-poly with adult AoE proportions (not chibi), skeletal animations, FirstAge thatch huts, leather tents and palisade, fur clothes and flint spears, Commander Nara, bulls and deer. 10 eras from Stone Age to Far Future, 8 maps, 12-chapter story campaign - journey town to town recruiting loyalists, build bases, defend, capture and siege cities. English by default, Hebrew RTL toggle.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-stone.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-commander.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-title.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-future.jpg"
+      ],
+      "screenshots_note": "רינדורי תוכנה של המשחק, לא צילומי מכשיר"
     }
   ]
 }
