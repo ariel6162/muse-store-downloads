@@ -1,220 +1,220 @@
 {
- "apps": [
-  {
-   "id": "com.ariel.musestore",
-   "name": "החנות שלי",
-   "version_code": 3,
-   "version_name": "1.2.0",
-   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/v1.2.0/muse-store-v1.2.0.apk",
-   "sha256": "a075758a7792fa46e051e3fcb23b5d11d39e6654e974669084ec32236f74fbd1",
-   "size": 87945,
-   "icon_text": "ח",
-   "icon_color": "#1B7A43",
-   "release_notes": "צילומי מסך בדף כל אפליקציה: קרוסלה אופקית כמו ב-Google Play, הקשה להגדלה למסך מלא. תמונות לכל 7 האפליקציות בקטלוג.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/store-1.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/store-2.jpg"
-   ],
-   "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
-  },
-  {
-   "id": "com.frontline1944.rts",
-   "name": "חזית 1944",
-   "version_code": 1,
-   "version_name": "1.0.0",
-   "apk_url": "https://github.com/ariel6162/frontline-1944-downloads/releases/download/v1.0.0/frontline-1944-v1.0.0.apk",
-   "sha256": "1cf8d3ba2e243450f83076487e132eaf42efcdbf45cc15cb1ca5ba91484d5da9",
-   "size": 25140,
-   "icon_text": "ח",
-   "icon_color": "#B5451B",
-   "release_notes": "גרסה ראשונה: משחק אסטרטגיה בזמן אמת במלחמת העולם השנייה — מצב סיפור עם 3 משימות וקרב פתוח.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/frontline-1.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/frontline-2.jpg"
-   ],
-   "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
-  },
-  {
-   "id": "com.ariel.skyislands",
-   "name": "Sky Islands",
-   "version_code": 6,
-   "version_name": "2.0.1",
-   "apk_url": "https://github.com/ariel6162/sky-islands-downloads/releases/download/v2.0.1/sky-islands-v2.0.1.apk",
-   "sha256": "7f579cfa6b2207e20bfbda882cda2b5fbb0d4c95aaa57119a15a2c84d94d01f7",
-   "size": 127477,
-   "icon_text": "S",
-   "icon_color": "#1B6FB5",
-   "release_notes": "Campaign zones with a boss every 5 waves, enemy types, rings and coins, hangar upgrades, music. English by default, Hebrew toggle in menu.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/sky-1.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/sky-2.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/sky-3.jpg"
-   ],
-   "screenshots_note": "פריימים מהקלטת מסך אמיתית מהמכשיר"
-  },
-  {
-   "id": "com.rashilive.app",
-   "name": "רש״י חי",
-   "version_code": 4,
-   "version_name": "1.2.0",
-   "apk_url": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.2.0/rashi-live-v1.2.0.apk",
-   "sha256": "b6e5371478307c264dc8b53e611a3e61d68c56ca23e35bba004b3fb8a61305df",
-   "size": 60717466,
-   "icon_text": "ר",
-   "icon_color": "#7A4A1B",
-   "release_notes": "מודל AI על המכשיר (Gemma 3 1B, הורדה חד־פעמית של כ־555MB בהפעלה הראשונה) מחליט בזמן אמת אילו מושגים מעל הבנת ילד בן עשר ומפרש אותם בעברית פשוטה, תוך כדי השיחה. לקסיקון מורחב של 465 מונחים עם התאמה מורפולוגית נותן הסבר מיידי כגיבוי, עד 3 הסברים למשפט. שימו לב: הגרסה חתומה במפתח חדש, לכן נדרשת הסרה חד־פעמית של הגרסה הישנה והתקנה מחדש מהחנות.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rashi-1.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rashi-2.jpg"
-   ],
-   "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
-  },
-  {
-   "id": "com.debatecast.app",
-   "name": "DebateCast",
-   "version_code": 12,
-   "version_name": "2.0.5",
-   "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.5/debatecast-v2.0.5.apk",
-   "sha256": "8046c0a3f287537ce2c2f3bc1ba7b4b66e58c5d45ec29ff4feb6b6e558f24ac3",
-   "size": 77023301,
-   "icon_text": "D",
-   "icon_color": "#5B3A8E",
-   "release_notes": "התלהבות ופתיח מדויק: האפליקציה לומדת מהתמלולים את טקס הפתיחה המדויק (המגישים מציגים זה את זה ואז שם התוכנית) ואוכפת אותו בתסריט, עם פרופיל אנרגיה, תגובות חיות והנחיות רגש לכל תור. מגישים קיימים נלמדים מחדש אוטומטית.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/debatecast-1.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/debatecast-2.jpg"
-   ],
-   "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
-  },
-  {
-   "id": "com.vocallift.app",
-   "name": "VocalLift",
-   "version_code": 3,
-   "version_name": "1.1.1",
-   "apk_url": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.1/vocallift-v1.1.1.apk",
-   "sha256": "9b26f479dcd9d93303c65b87dfb477e59ac646861f5122ba4fc4733dfbe72a09",
-   "size": 181522010,
-   "icon_text": "V",
-   "icon_color": "#B51B6F",
-   "release_notes": "תיקון קריסה בעריכת אוטו־טיון: רינדור אחד בכל פעם, ביטול מיידי של רינדורים קודמים, וניתוח גובה צליל מהיר בהרבה. גרירת הסליידרים כבר לא מצטברת ולא סוגרת את האפליקציה.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/vocallift-1.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/vocallift-2.jpg"
-   ],
-   "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר",
-   "versionCode": 3,
-   "versionName": "1.1.1",
-   "apkUrl": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.1/vocallift-v1.1.1.apk",
-   "releaseNotes": "תיקון קריסה בעריכת אוטו־טיון: רינדור אחד בכל פעם, ביטול מיידי של רינדורים קודמים, וניתוח גובה צליל מהיר בהרבה. גרירת הסליידרים כבר לא מצטברת ולא סוגרת את האפליקציה."
-  },
-  {
-   "id": "com.ariel.templeeye",
-   "name": "Temple of the Eye",
-   "version_code": 6,
-   "version_name": "5.0.0",
-   "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v5.0.0/temple-of-the-eye-v5.0.0.apk",
-   "sha256": "fdf3ec8c2ad2d8543c703e4abcb70b2df84271e6dd1fe82d5473e54ddc770b6d",
-   "size": 11593941,
-   "icon_text": "👁",
-   "icon_color": "#7A1B2E",
-   "category": "games",
-   "release_notes": "5.0.0: third-person epic illustration (not platformer), first-slash crash fix, varied brush slashes.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-1.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-2.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-3.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-4.jpg"
-   ],
-   "screenshots_note": "רינדורי תוכנה של סצנת המשחק, לא צילומי מכשיר"
-  },
-  {
-   "id": "com.leadmanager.app",
-   "name": "מנהל לידים",
-   "version_code": 14,
-   "version_name": "1.7.0",
-   "apk_url": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.7.0/lead-manager-v1.7.0.apk",
-   "sha256": "c494436d79873be06b6c9c78aa8d6ea797e017d0a7dd99041da0ab1754d1e12c",
-   "size": 14989957,
-   "icon_text": "ל",
-   "icon_color": "#0B2A4A",
-   "category": "productivity",
-   "release_notes": "1.7.0 חתומה במפתח חדש — לא מתקינה מעל הישנה. לפני הסרת הישנה: הגדרות ← שתף קובץ גיבוי; בחדשה: ייבא גיבוי מהגרסה הישנה. גיבוי מלא: לידים, הודעות, שיחות, סיכומים, חוקים והגדרות, במיזוג בלי מחיקה.",
-   "screenshots": [],
-   "screenshots_note": "אין צילומי מכשיר עדיין"
-  },
-  {
-   "id": "com.empiresofages.rts",
-   "name": "Empires of Ages",
-   "version_code": 11,
-   "version_name": "8.0.1",
-   "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v8.0.1/empires-of-ages-v8.0.1.apk",
-   "sha256": "0eba5196dad1ba97b463b4a5d720acaedf7518795eaa83342fbfb3c58fda73b8",
-   "size": 15743238,
-   "icon_text": "E",
-   "icon_color": "#8A5A12",
-   "release_notes": "8.0.1: zoom-out fix - units stay recognizable human silhouettes (head, shoulders, separated legs, weapons/shields) at every zoom in all 10 eras, no more cylinder proxies. Full rigs stay longer, Commander Nara never drops detail.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/empires-stone.png",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/empires-medieval.png",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/empires-future.png"
-   ],
-   "screenshots_note": "רינדורי תוכנה של המשחק, לא צילומי מכשיר"
-  },
-  {
-   "id": "com.ariel.wishlist",
-   "name": "ווישליסט",
-   "version_code": 6,
-   "version_name": "3.0.0",
-   "apk_url": "https://github.com/ariel6162/wishlist-downloads/releases/download/v3.0.0/wishlist-v3.0.0.apk",
-   "sha256": "a91507bf6787baaef5f5b2c1355d96f941c8b14da41fe5b3064f93a832a45308",
-   "size": 78501,
-   "icon_text": "ו",
-   "icon_color": "#B33A2B",
-   "release_notes": "3.0.0: עיצוב מסחרי ברמת ביג-טק, אנגלית כברירת מחדל, השוואת מחירים בתוך האפליקציה.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-deals.png",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-detail.png",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-projects.png"
-   ],
-   "screenshots_note": "רינדורי תוכנה של הגרסה הנוכחית, לא צילומי מכשיר"
-  },
-  {
-   "id": "com.ariel.agesunbound",
-   "name": "Ages Unbound",
-   "version_code": 1,
-   "version_name": "1.0.0",
-   "apk_url": "https://github.com/ariel6162/ages-unbound-downloads/releases/download/v1.0.0/ages-unbound-v1.0.0.apk",
-   "sha256": "cf5f281112562630389c985d9f52f4f1217cd6d4b218e51f7334ceadc63a0276",
-   "size": 9051753,
-   "icon_text": "A",
-   "icon_color": "#8A5A12",
-   "release_notes": "New parallel strategy game in the demo v2 style: true 3D low-poly with adult AoE proportions (not chibi), skeletal animations, FirstAge thatch huts, leather tents and palisade, fur clothes and flint spears, Commander Nara, bulls and deer. 10 eras from Stone Age to Far Future, 8 maps, 12-chapter story campaign - journey town to town recruiting loyalists, build bases, defend, capture and siege cities. English by default, Hebrew RTL toggle.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-stone.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-commander.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-title.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-future.jpg"
-   ],
-   "screenshots_note": "רינדורי תוכנה של המשחק, לא צילומי מכשיר"
-  },
-  {
-   "id": "com.ariel.rhythmtrainer",
-   "name": "מתרגל קצב",
-   "version_code": 1,
-   "version_name": "1.0.0",
-   "apk_url": "https://github.com/ariel6162/rhythm-trainer-downloads/releases/download/v1.0.0/rhythm-trainer-v1.0.0.apk",
-   "sha256": "2c4e24565b99ee298faed9b40263f36c079764cf213a1b6ef6d3d3c1e0942f7b",
-   "size": 111290,
-   "icon_text": "♪",
-   "icon_color": "#7C3AED",
-   "release_notes": "צ׳ארטי קצב ב־8 רמות ו־50 תבניות, תרגול בהקשה על המסך או בקול מהפה עם זיהוי מיקרופון, מטרונום או שמע של הקצב או שניהם, בחירת תבניות ובניית תבנית משלך, כיול שיהוי וסטטיסטיקה. עברית RTL, אנגלית בהגדרות.",
-   "screenshots": [
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-01-home-he.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-02-practice-tap-he.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-03-practice-voice-he.jpg",
-    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-05-picker-he.jpg"
-   ],
-   "screenshots_note": "רינדורי תוכנה של האפליקציה, לא צילומי מכשיר"
-  }
- ]
+  "apps": [
+    {
+      "id": "com.ariel.musestore",
+      "name": "החנות שלי",
+      "version_code": 3,
+      "version_name": "1.2.0",
+      "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/v1.2.0/muse-store-v1.2.0.apk",
+      "sha256": "a075758a7792fa46e051e3fcb23b5d11d39e6654e974669084ec32236f74fbd1",
+      "size": 87945,
+      "icon_text": "ח",
+      "icon_color": "#1B7A43",
+      "release_notes": "צילומי מסך בדף כל אפליקציה: קרוסלה אופקית כמו ב-Google Play, הקשה להגדלה למסך מלא. תמונות לכל 7 האפליקציות בקטלוג.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/store-1.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/store-2.jpg"
+      ],
+      "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.frontline1944.rts",
+      "name": "חזית 1944",
+      "version_code": 1,
+      "version_name": "1.0.0",
+      "apk_url": "https://github.com/ariel6162/frontline-1944-downloads/releases/download/v1.0.0/frontline-1944-v1.0.0.apk",
+      "sha256": "1cf8d3ba2e243450f83076487e132eaf42efcdbf45cc15cb1ca5ba91484d5da9",
+      "size": 25140,
+      "icon_text": "ח",
+      "icon_color": "#B5451B",
+      "release_notes": "גרסה ראשונה: משחק אסטרטגיה בזמן אמת במלחמת העולם השנייה — מצב סיפור עם 3 משימות וקרב פתוח.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/frontline-1.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/frontline-2.jpg"
+      ],
+      "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.ariel.skyislands",
+      "name": "Sky Islands",
+      "version_code": 6,
+      "version_name": "2.0.1",
+      "apk_url": "https://github.com/ariel6162/sky-islands-downloads/releases/download/v2.0.1/sky-islands-v2.0.1.apk",
+      "sha256": "7f579cfa6b2207e20bfbda882cda2b5fbb0d4c95aaa57119a15a2c84d94d01f7",
+      "size": 127477,
+      "icon_text": "S",
+      "icon_color": "#1B6FB5",
+      "release_notes": "Campaign zones with a boss every 5 waves, enemy types, rings and coins, hangar upgrades, music. English by default, Hebrew toggle in menu.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/sky-1.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/sky-2.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/sky-3.jpg"
+      ],
+      "screenshots_note": "פריימים מהקלטת מסך אמיתית מהמכשיר"
+    },
+    {
+      "id": "com.rashilive.app",
+      "name": "רש״י חי",
+      "version_code": 4,
+      "version_name": "1.2.0",
+      "apk_url": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.2.0/rashi-live-v1.2.0.apk",
+      "sha256": "b6e5371478307c264dc8b53e611a3e61d68c56ca23e35bba004b3fb8a61305df",
+      "size": 60717466,
+      "icon_text": "ר",
+      "icon_color": "#7A4A1B",
+      "release_notes": "מודל AI על המכשיר (Gemma 3 1B, הורדה חד־פעמית של כ־555MB בהפעלה הראשונה) מחליט בזמן אמת אילו מושגים מעל הבנת ילד בן עשר ומפרש אותם בעברית פשוטה, תוך כדי השיחה. לקסיקון מורחב של 465 מונחים עם התאמה מורפולוגית נותן הסבר מיידי כגיבוי, עד 3 הסברים למשפט. שימו לב: הגרסה חתומה במפתח חדש, לכן נדרשת הסרה חד־פעמית של הגרסה הישנה והתקנה מחדש מהחנות.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rashi-1.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rashi-2.jpg"
+      ],
+      "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.debatecast.app",
+      "name": "DebateCast",
+      "version_code": 12,
+      "version_name": "2.0.5",
+      "apk_url": "https://github.com/ariel6162/muse-store-downloads/releases/download/debatecast-v2.0.5/debatecast-v2.0.5.apk",
+      "sha256": "8046c0a3f287537ce2c2f3bc1ba7b4b66e58c5d45ec29ff4feb6b6e558f24ac3",
+      "size": 77023301,
+      "icon_text": "D",
+      "icon_color": "#5B3A8E",
+      "release_notes": "התלהבות ופתיח מדויק: האפליקציה לומדת מהתמלולים את טקס הפתיחה המדויק (המגישים מציגים זה את זה ואז שם התוכנית) ואוכפת אותו בתסריט, עם פרופיל אנרגיה, תגובות חיות והנחיות רגש לכל תור. מגישים קיימים נלמדים מחדש אוטומטית.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/debatecast-1.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/debatecast-2.jpg"
+      ],
+      "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.vocallift.app",
+      "name": "VocalLift",
+      "version_code": 3,
+      "version_name": "1.1.1",
+      "apk_url": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.1/vocallift-v1.1.1.apk",
+      "sha256": "9b26f479dcd9d93303c65b87dfb477e59ac646861f5122ba4fc4733dfbe72a09",
+      "size": 181522010,
+      "icon_text": "V",
+      "icon_color": "#B51B6F",
+      "release_notes": "תיקון קריסה בעריכת אוטו־טיון: רינדור אחד בכל פעם, ביטול מיידי של רינדורים קודמים, וניתוח גובה צליל מהיר בהרבה. גרירת הסליידרים כבר לא מצטברת ולא סוגרת את האפליקציה.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/vocallift-1.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/vocallift-2.jpg"
+      ],
+      "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר",
+      "versionCode": 3,
+      "versionName": "1.1.1",
+      "apkUrl": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.1/vocallift-v1.1.1.apk",
+      "releaseNotes": "תיקון קריסה בעריכת אוטו־טיון: רינדור אחד בכל פעם, ביטול מיידי של רינדורים קודמים, וניתוח גובה צליל מהיר בהרבה. גרירת הסליידרים כבר לא מצטברת ולא סוגרת את האפליקציה."
+    },
+    {
+      "id": "com.ariel.templeeye",
+      "name": "Temple of the Eye",
+      "version_code": 6,
+      "version_name": "5.0.0",
+      "apk_url": "https://github.com/ariel6162/temple-of-the-eye-downloads/releases/download/v5.0.0/temple-of-the-eye-v5.0.0.apk",
+      "sha256": "fdf3ec8c2ad2d8543c703e4abcb70b2df84271e6dd1fe82d5473e54ddc770b6d",
+      "size": 11593941,
+      "icon_text": "👁",
+      "icon_color": "#7A1B2E",
+      "category": "games",
+      "release_notes": "5.0.0: third-person epic illustration (not platformer), first-slash crash fix, varied brush slashes.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-1.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-2.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-3.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/temple5-4.jpg"
+      ],
+      "screenshots_note": "רינדורי תוכנה של סצנת המשחק, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.leadmanager.app",
+      "name": "מנהל לידים",
+      "version_code": 14,
+      "version_name": "1.7.0",
+      "apk_url": "https://github.com/ariel6162/lead-manager-downloads/releases/download/v1.7.0/lead-manager-v1.7.0.apk",
+      "sha256": "c494436d79873be06b6c9c78aa8d6ea797e017d0a7dd99041da0ab1754d1e12c",
+      "size": 14989957,
+      "icon_text": "ל",
+      "icon_color": "#0B2A4A",
+      "category": "productivity",
+      "release_notes": "1.7.0 חתומה במפתח חדש — לא מתקינה מעל הישנה. לפני הסרת הישנה: הגדרות ← שתף קובץ גיבוי; בחדשה: ייבא גיבוי מהגרסה הישנה. גיבוי מלא: לידים, הודעות, שיחות, סיכומים, חוקים והגדרות, במיזוג בלי מחיקה.",
+      "screenshots": [],
+      "screenshots_note": "אין צילומי מכשיר עדיין"
+    },
+    {
+      "id": "com.empiresofages.rts",
+      "name": "Empires of Ages",
+      "version_code": 12,
+      "version_name": "9.0.0",
+      "apk_url": "https://github.com/ariel6162/empires-of-ages-downloads/releases/download/v9.0.0/empires-of-ages-v9.0.0.apk",
+      "sha256": "515576edf32cc51440648d0bb0ded336dd085fd45084fb6a86461df213ed1a5b",
+      "size": 15766974,
+      "icon_text": "E",
+      "icon_color": "#8A5A12",
+      "release_notes": "9.0.0 Seas & Sieges: naval warfare (dock, fishing/transport/warships, new Archipelago map, AI invasions), walls/gates/siege depth/garrison/repair, formations/stances/patrol/control groups, AI personalities (Rusher/Boomer/Turtle) + difficulty, campaign chapters 13-16, market, post-game stats. True 3D, recognizable silhouettes at every zoom.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/v90-naval.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/v90-siege.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/v90-archipelago.png"
+      ],
+      "screenshots_note": "רינדורי תוכנה של המשחק, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.ariel.wishlist",
+      "name": "ווישליסט",
+      "version_code": 6,
+      "version_name": "3.0.0",
+      "apk_url": "https://github.com/ariel6162/wishlist-downloads/releases/download/v3.0.0/wishlist-v3.0.0.apk",
+      "sha256": "a91507bf6787baaef5f5b2c1355d96f941c8b14da41fe5b3064f93a832a45308",
+      "size": 78501,
+      "icon_text": "ו",
+      "icon_color": "#B33A2B",
+      "release_notes": "3.0.0: עיצוב מסחרי ברמת ביג-טק, אנגלית כברירת מחדל, השוואת מחירים בתוך האפליקציה.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-deals.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-detail.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/wishlist-projects.png"
+      ],
+      "screenshots_note": "רינדורי תוכנה של הגרסה הנוכחית, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.ariel.agesunbound",
+      "name": "Ages Unbound",
+      "version_code": 1,
+      "version_name": "1.0.0",
+      "apk_url": "https://github.com/ariel6162/ages-unbound-downloads/releases/download/v1.0.0/ages-unbound-v1.0.0.apk",
+      "sha256": "cf5f281112562630389c985d9f52f4f1217cd6d4b218e51f7334ceadc63a0276",
+      "size": 9051753,
+      "icon_text": "A",
+      "icon_color": "#8A5A12",
+      "release_notes": "New parallel strategy game in the demo v2 style: true 3D low-poly with adult AoE proportions (not chibi), skeletal animations, FirstAge thatch huts, leather tents and palisade, fur clothes and flint spears, Commander Nara, bulls and deer. 10 eras from Stone Age to Far Future, 8 maps, 12-chapter story campaign - journey town to town recruiting loyalists, build bases, defend, capture and siege cities. English by default, Hebrew RTL toggle.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-stone.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-commander.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-title.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-future.jpg"
+      ],
+      "screenshots_note": "רינדורי תוכנה של המשחק, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.ariel.rhythmtrainer",
+      "name": "מתרגל קצב",
+      "version_code": 1,
+      "version_name": "1.0.0",
+      "apk_url": "https://github.com/ariel6162/rhythm-trainer-downloads/releases/download/v1.0.0/rhythm-trainer-v1.0.0.apk",
+      "sha256": "2c4e24565b99ee298faed9b40263f36c079764cf213a1b6ef6d3d3c1e0942f7b",
+      "size": 111290,
+      "icon_text": "♪",
+      "icon_color": "#7C3AED",
+      "release_notes": "צ׳ארטי קצב ב־8 רמות ו־50 תבניות, תרגול בהקשה על המסך או בקול מהפה עם זיהוי מיקרופון, מטרונום או שמע של הקצב או שניהם, בחירת תבניות ובניית תבנית משלך, כיול שיהוי וסטטיסטיקה. עברית RTL, אנגלית בהגדרות.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-01-home-he.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-02-practice-tap-he.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-03-practice-voice-he.jpg",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-05-picker-he.jpg"
+      ],
+      "screenshots_note": "רינדורי תוכנה של האפליקציה, לא צילומי מכשיר"
+    }
+  ]
 }
