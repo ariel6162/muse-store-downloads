@@ -196,6 +196,25 @@
     "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/ages-unbound-future.jpg"
    ],
    "screenshots_note": "רינדורי תוכנה של המשחק, לא צילומי מכשיר"
+  },
+  {
+   "id": "com.ariel.rhythmtrainer",
+   "name": "מתרגל קצב",
+   "version_code": 1,
+   "version_name": "1.0.0",
+   "apk_url": "https://github.com/ariel6162/rhythm-trainer-downloads/releases/download/v1.0.0/rhythm-trainer-v1.0.0.apk",
+   "sha256": "2c4e24565b99ee298faed9b40263f36c079764cf213a1b6ef6d3d3c1e0942f7b",
+   "size": 111290,
+   "icon_text": "♪",
+   "icon_color": "#7C3AED",
+   "release_notes": "צ׳ארטי קצב ב־8 רמות ו־50 תבניות, תרגול בהקשה על המסך או בקול מהפה עם זיהוי מיקרופון, מטרונום או שמע של הקצב או שניהם, בחירת תבניות ובניית תבנית משלך, כיול שיהוי וסטטיסטיקה. עברית RTL, אנגלית בהגדרות.",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-01-home-he.jpg",
+    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-02-practice-tap-he.jpg",
+    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-03-practice-voice-he.jpg",
+    "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-05-picker-he.jpg"
+   ],
+   "screenshots_note": "רינדורי תוכנה של האפליקציה, לא צילומי מכשיר"
   }
  ]
 }
