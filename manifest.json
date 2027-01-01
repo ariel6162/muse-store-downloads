@@ -215,6 +215,24 @@
         "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/rhythm-05-picker-he.jpg"
       ],
       "screenshots_note": "רינדורי תוכנה של האפליקציה, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.ariel.morphworld",
+      "name": "מורף — עולם שמשתנה",
+      "version_code": 1,
+      "version_name": "1.0.0",
+      "apk_url": "https://github.com/ariel6162/morph-world-downloads/releases/download/v1.0.0/morph-world-v1.0.0.apk",
+      "sha256": "23aa267f4acdea7e099f9a5ece5e90f0d1b00d7b15418a63fb511aaf3edb8c8b",
+      "size": 103098,
+      "icon_text": "מ",
+      "icon_color": "#0E7C86",
+      "release_notes": "תוכנה גמישה: משחק פלטפורמה עם צ׳אט צד — מבקשים עולם קרח/לבה/כל רעיון והמשחק נבנה מחדש מול העיניים. מודל בעלים אוטונומי מחליט לבד מה לתקן ולהוסיף לפי השימוש, עם יומן אבולוציה ושחזור לכל גרסה.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/morph-1.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/morph-2.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/morph-3.png"
+      ],
+      "screenshots_note": "רינדורים מהאפליקציה, לא צילומי מכשיר"
     }
   ]
 }
