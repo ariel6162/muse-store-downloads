@@ -233,6 +233,23 @@
         "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/morph-3.png"
       ],
       "screenshots_note": "רינדורים מהאפליקציה, לא צילומי מכשיר"
+    },
+    {
+      "id": "com.ariel.evolutionowner",
+      "name": "הבעלים",
+      "version_code": 1,
+      "version_name": "1.0.0",
+      "apk_url": "https://github.com/ariel6162/evolution-owner-downloads/releases/download/v1.0.0/evolution-owner-v1.0.0.apk",
+      "sha256": "ec4cdf002d4529b0d3179ee7b1c7ce3faf2b4bf7a9d042cb5cf266d759807e97",
+      "size": 21877722,
+      "icon_text": "ב",
+      "icon_color": "#0E7A5F",
+      "release_notes": "אפליקציה שמתפתחת לבד: מודל על המכשיר (Gemma, הורדה חד־פעמית ~555MB) צופה בשימוש ובקריסות ומחליט לבד מה להוסיף, למחוק ולתקן. יומן החלטות עם נימוקים, כפתור עצירה וגלגול אחורה. דרישות שהמודל כותב נשלחות ל-Muse שבונה גרסה הבאה.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/evolution-1.png",
+        "https://raw.githubusercontent.com/ariel6162/muse-store-downloads/main/screenshots/evolution-2.png"
+      ],
+      "screenshots_note": "תמונות תצוגה שנוצרו להמחשה, לא צילומי מכשיר"
     }
   ]
 }
